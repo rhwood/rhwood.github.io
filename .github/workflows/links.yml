@@ -33,7 +33,7 @@ jobs:
           python-version-file: .python-version
           cache: pip
       - name: Install Zensical
-        run: pip install -r requirements.txt
+        run: pip install --require-hashes -r requirements.txt
       - name: Build with Zensical
         run: zensical build --clean --strict
       - name: Configure link check

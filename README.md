@@ -37,9 +37,17 @@ Building
 
 ```sh
 python3 -m venv .venv && . .venv/bin/activate
-pip install -r requirements.txt
+pip install --require-hashes -r requirements.txt
 zensical serve          # preview at http://localhost:8000
 zensical build --strict # output in _site/
+```
+
+`requirements.txt` pins every dependency with hashes and is generated from `requirements.in`.
+To change dependencies, edit `requirements.in` and regenerate it with
+[pip-tools](https://pip-tools.readthedocs.io):
+
+```sh
+pip-compile --generate-hashes --allow-unsafe --strip-extras requirements.in
 ```
 
 Checking links
