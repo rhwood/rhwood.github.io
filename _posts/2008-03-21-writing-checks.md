@@ -7,7 +7,8 @@ tags:
   - checks
   - credit
   - debit
-  - finances satisfaction
+  - finances
+  - satisfaction
 redirect_from:
   - /post/171927073240/writing-checks
 ---

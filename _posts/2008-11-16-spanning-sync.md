@@ -6,7 +6,8 @@ tags:
   - Google
   - macOS
   - shameless commerce
-  - single copy" "Spanning Sync
+  - single copy
+  - Spanning Sync
 redirect_from:
   - /post/170889389465/spanning-sync
 ---

@@ -5,7 +5,8 @@ categories: Mutterings
 tags:
   - continuous integration
   - development
-  - Jenkins macOS
+  - Jenkins
+  - macOS
 redirect_from:
   - /post/65038713155/a-jenkins-node-daemon-on-os-x
 ---

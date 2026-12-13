@@ -6,7 +6,8 @@ tags:
   - contribution
   - Linux
   - patch
-  - VMware work
+  - VMware
+  - work
 redirect_from:
   - /post/171927033445/dhcp-in-vmware-server
 ---

@@ -6,7 +6,8 @@ tags:
   - Cocoa
   - MacPorts
   - MacPorts.framework
-  - Pallet Objective-C
+  - Pallet
+  - Objective-C
 redirect_from:
   - /post/171859744090/pallet-and-macportsframework
 ---

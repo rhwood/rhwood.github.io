@@ -3,7 +3,8 @@ title: Transmission Goodness
 date: 2008-05-29 00:00
 categories: Mutterings
 tags:
-  - Fedora torrent
+  - Fedora
+  - torrent
 redirect_from:
   - /post/171927184020/transmission-goodness
 ---

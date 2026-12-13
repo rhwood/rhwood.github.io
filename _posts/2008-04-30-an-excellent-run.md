@@ -3,7 +3,8 @@ title: An excellent run
 date: 2008-04-30 00:00
 categories: Mutterings
 tags:
-  - mornings running
+  - mornings
+  - running
 redirect_from:
   - /post/171927104885/an-excellent-run
 ---

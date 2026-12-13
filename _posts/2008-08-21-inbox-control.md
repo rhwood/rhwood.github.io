@@ -2,7 +2,8 @@
 title: Inbox Control
 date: 2008-08-21 00:00
 categories: Mutterings
-tags: inbox 0
+tags:
+  - Inbox Zero
 redirect_from:
   - /post/171655371005/inbox-control
 ---

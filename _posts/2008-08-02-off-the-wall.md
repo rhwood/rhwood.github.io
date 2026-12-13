@@ -3,7 +3,8 @@ title: Off the Wall
 date: 2008-08-02 00:00
 categories: Mutterings
 tags:
-  - iTunes music
+  - iTunes
+  - music
 redirect_from:
   - /post/171927903480/off-the-wall
 ---

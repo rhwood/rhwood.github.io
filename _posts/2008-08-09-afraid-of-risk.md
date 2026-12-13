@@ -6,7 +6,8 @@ tags:
   - family
   - fear
   - life
-  - openness risk
+  - openness
+  - risk
 redirect_from:
   - /post/171927915530/afraid-of-risk
 ---

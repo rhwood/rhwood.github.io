@@ -4,7 +4,8 @@ date: 2018-08-16 07:53
 categories: Mutterings
 tags:
   - crime
-  - Nickelodeon Tintin
+  - Nickelodeon
+  - Tintin
 redirect_from:
   - /post/177056396615/tintin-and-the-diamond-smugglers
 ---
