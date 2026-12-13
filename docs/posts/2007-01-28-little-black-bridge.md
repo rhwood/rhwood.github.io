@@ -10,6 +10,7 @@ tags:
 - BRIO
 - family
 - wooden train
+- photos
 ---
 
 ![Little Black Bridge](/assets/2007-01-28-little-black-bridge.jpeg)

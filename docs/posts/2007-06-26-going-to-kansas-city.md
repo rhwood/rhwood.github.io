@@ -11,6 +11,7 @@ tags:
 - Chicago
 - family
 - Kansas City
+- photos
 ---
 
 [![](https://lh3.google.com/image/randall.h.wood/RnMbjIOsuYE/AAAAAAAAA7o/wrAWmitJ1F0/s160-c/KansasCity2007.jpg)](https://photos.app.goo.gl/cDbdtCngm9hVW8w59)

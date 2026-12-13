@@ -6,6 +6,8 @@ authors:
 - rhwood
 categories:
 - Mutterings
+tags:
+- photos
 ---
 
 ![untitled](https://64.media.tumblr.com/cb0dea5eec08a0e834721a7c25ee30af/tumblr_mwb25wyFvt1szvcjuo1_500.jpg)

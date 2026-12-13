@@ -9,6 +9,7 @@ categories:
 tags:
 - biking
 - Kansas City
+- photos
 ---
 
 ![warning sign](/assets/2018-08-10-some-dangers-to-bicyclists-are-quite-specific.jpeg)
