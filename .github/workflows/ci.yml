@@ -1,0 +1,49 @@
+name: CI Tests
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: [ "main" ]
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Setup Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version-file: .python-version
+          cache: pip
+      - name: Install Zensical
+        run: pip install --require-hashes -r requirements.txt
+      - name: Build with Zensical
+        # --strict fails the build on warnings, such as broken internal links
+        run: zensical build --clean --strict
+      - name: Configure link check
+        run: scripts/lychee-site-config.sh
+      - name: Test links
+        # Check links within the site against the build, so pages this change adds
+        # pass before they are deployed. Links to other sites are checked weekly by
+        # links.yml instead, so link rot elsewhere does not fail unrelated changes.
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            --no-progress
+            --offline
+            --config lychee.toml
+            --config lychee/site.toml
+            "_site/**/*.html"
+          fail: true

@@ -11,14 +11,14 @@ updates:
       applies-to: version-updates
       patterns:
         - "*"
-- package-ecosystem: bundler
+- package-ecosystem: pip
   directory: /
   schedule:
     interval: monthly
   cooldown:
     default-days: 7
   groups:
-    monthly-bundler-updates:
+    monthly-pip-updates:
       applies-to: version-updates
       patterns:
         - "*"

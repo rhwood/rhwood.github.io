@@ -4,15 +4,18 @@
 .swiftpm
 Output
 
-# Jekyll Artifacts
+# Zensical Artifacts
 _site
-.sass-cache
-.jekyll-cache
-.jekyll-metadata
-vendor
+.cache
+.venv
+__pycache__
 
 # macOS Artifacts
 .DS_Store
 
 # Obsidian Artifacts
 .obsidian
+
+# Link check artifacts
+lychee/
+.lycheecache
