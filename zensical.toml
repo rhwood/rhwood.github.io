@@ -16,8 +16,10 @@ nav = [
   { "Projects" = [
     "projects/index.md",
     { "Amtrak Virginia Ridership" = "https://rhwood.github.io/amtk-va-ridership/" },
+    { "Brightline Florida Ridership" = "https://rhwood.github.io/brightline-stats/" },
     { "JSplitButton" = "https://rhwood.github.io/jsplitbutton/" },
     { "JInputValidator" = "https://rhwood.github.io/jinputvalidator/" },
+    { "WMATA.swiftui" = "https://rhwood.github.io/WMATAUI.swift/documentation/wmataui" },
   ] },
   { "Tags" = "tags/index.md" },
   { "About" = "about/index.md" },
