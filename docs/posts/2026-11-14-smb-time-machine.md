@@ -18,6 +18,7 @@ When macOS 26 began warning me that the [AirPort Time Capsule](https://en.wikipe
 <!-- more -->
 
 Once I got back, I learned:
+
 1. At some point, the Time Capsule suffered a soft disk failure and wasn’t really working anyway.
 2. [James Chang](https://github.com/jamesyc) created a nice hack, [TimeCapsuleSMB](https://jamesyc.github.io/TimeCapsuleSMB/), to keep the ⁣Time Capsule running.
 

@@ -17,6 +17,7 @@ This is the first of what I hope will be a weekly report on the goings on with t
 <!-- more -->
 
 Most of the ports in the GNOME Platform are at least at the correct major.minor version, if not the most current version, with a couple of exceptions:
+
 * __gnome-vfs__ gnome-vfs is a development version, as the current stable version requires a rigorous dbus, which MacPorts currently does not have. I have submitted some bug reports to the dbus project, trying to get dbus working.
 * __gnome-vfs-monikers__ This is a new package in GNOME, and just simply has not been ported yet. Anyone want to help?
 * __gtk-doc__ This package used to have some very nasty dependencies that neither the [Fink](https://www.finkproject.org) or MacPorts projects got working well. It may be portable now, but I have yet to attempt it. Most ports that would use it gracefully work around its absence.
