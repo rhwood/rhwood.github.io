@@ -1,0 +1,11 @@
+# Shared lychee settings for the link checks in .github/workflows.
+# scripts/lychee-site-config.sh adds the settings that depend on the build.
+
+# Accept 302 (redirects), 403 (forbidden), 406 (not acceptable), 418 (I'm a teapot),
+# 429 (rate limited), 503 (service unavailable), and 999 (LinkedIn's "bot detected")
+# Manual testing should not accept these status codes, but for automated testing, we
+# want to avoid false positives from sites that block bots or have temporary redirects.
+accept = ["200..=299", "302", "403", "406", "418", "429", "503", "999"]
+
+# A link to a directory must have an index.html, as a web server requires.
+index_files = ["index.html"]

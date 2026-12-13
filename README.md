@@ -41,3 +41,18 @@ pip install -r requirements.txt
 zensical serve          # preview at http://localhost:8000
 zensical build --strict # output in _site/
 ```
+
+Checking links
+--------------
+
+Links are checked with [lychee](https://lychee.cli.rs). Links within the site are checked
+against `_site/` (not the live site), so new pages pass before they are deployed.
+
+```sh
+scripts/lychee-site-config.sh  # after zensical build
+lychee --offline --config lychee.toml --config lychee/site.toml '_site/**/*.html'
+```
+
+CI runs this offline check on every pull request. Links to other sites are checked weekly by
+`.github/workflows/links.yml`, which opens or updates a "Broken links" issue when any fail
+(drop `--offline` to run that check locally).

@@ -15,3 +15,7 @@ __pycache__
 
 # Obsidian Artifacts
 .obsidian
+
+# Link check artifacts
+lychee/
+.lycheecache

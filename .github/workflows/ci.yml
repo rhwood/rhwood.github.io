@@ -32,16 +32,18 @@ jobs:
       - name: Build with Zensical
         # --strict fails the build on warnings, such as broken internal links
         run: zensical build --clean --strict
+      - name: Configure link check
+        run: scripts/lychee-site-config.sh
       - name: Test links
-        # Accept 302 (redirects), 403 (forbidden), 406 (not acceptable), 418 (I'm a teapot),
-        # 429 (rate limited), 503 (service unavailable), and 999 (LinkedIn's "bot detected")
-        # Manual testing should not accept these status codes, but for automated testing, we
-        # want to avoid false positives from sites that block bots or have temporary redirects.
+        # Check links within the site against the build, so pages this change adds
+        # pass before they are deployed. Links to other sites are checked weekly by
+        # links.yml instead, so link rot elsewhere does not fail unrelated changes.
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: >-
             --no-progress
-            --root-dir "${{ github.workspace }}/_site"
-            --accept "200..=299,302,403,406,418,429,503,999"
+            --offline
+            --config lychee.toml
+            --config lychee/site.toml
             "_site/**/*.html"
           fail: true
