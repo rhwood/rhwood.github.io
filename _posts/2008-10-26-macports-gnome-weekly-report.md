@@ -4,7 +4,8 @@ date: 2008-10-26 00:00
 categories: Mutterings
 tags:
   - GNOME
-  - MacPorts "weekly report"
+  - MacPorts
+  - Weekly Report
 redirect_from:
   - /post/171305238400/macports-gnome-weekly-report
 ---

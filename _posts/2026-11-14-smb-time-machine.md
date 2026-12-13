@@ -5,8 +5,8 @@ categories: Ramblings
 tags:
   - iFixit
   - macOS
-  - Time_Capsule
-  - Time_Machine
+  - Time Capsule
+  - Time Machine
 ---
 When macOS 26 began warning me that the [AirPort Time Capsule](https://en.wikipedia.org/wiki/AirPort_Time_Capsule) I’d been using for Time Machine backups was not going to be supported starting with macOS 27, I knew I had to think more about how I back data up (iCloud is great for synchronizing data, but horrible for backing it up). However, before I could act on that I had to leave town for a few months to [take care of my father]({% post_url 2026-11-15-parent-care %}), and just continually got warnings about how long it’s been since I backed up the MacBook.
 

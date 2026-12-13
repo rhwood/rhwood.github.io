@@ -6,7 +6,8 @@ tags:
   - GIMP
   - GNOME
   - macOS
-  - MacPorts X11
+  - MacPorts
+  - X11
 redirect_from:
   - /post/171927887635/gimp-on-mac-os-x-without-x11-from-macports-redux
 ---

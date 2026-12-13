@@ -9,7 +9,8 @@ tags:
   - Jasper Wood
   - lecture
   - movie
-  - short Streetcar
+  - short
+  - Streetcar
 redirect_from:
   - /post/171859605100/streetcar
 ---

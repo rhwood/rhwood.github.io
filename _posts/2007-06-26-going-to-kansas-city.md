@@ -5,7 +5,8 @@ categories: Mutterings
 tags:
   - Amtrak
   - Chicago
-  - family "Kansas City"
+  - family
+  - Kansas City
 redirect_from:
   - /post/171790748210/going-to-kansas-city
 ---

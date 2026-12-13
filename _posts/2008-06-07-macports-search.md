@@ -4,7 +4,8 @@ date: 2008-06-07 00:00
 categories: Mutterings
 tags:
   - Google
-  - MacPorts search
+  - MacPorts
+  - search
 redirect_from:
   - /post/171927861665/macports-search
 ---

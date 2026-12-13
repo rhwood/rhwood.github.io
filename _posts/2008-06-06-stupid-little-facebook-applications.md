@@ -4,7 +4,8 @@ date: 2008-06-06 00:00
 categories: Mutterings
 tags:
   - addiction
-  - Facebook stupidity
+  - Facebook
+  - stupidity
 redirect_from:
   - /post/171927850695/stupid-little-facebook-applications
 ---

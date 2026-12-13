@@ -4,9 +4,10 @@ date: 2008-12-08 00:00
 categories: Mutterings
 tags:
   - iDisk
-  - incompatiblity
+  - incompatibility
   - Internet Explorer
-  - MobileMe interoperability
+  - MobileMe 
+  - interoperability
 redirect_from:
   - /post/170867219785/mobileme-and-incompatible-browsers
 ---
