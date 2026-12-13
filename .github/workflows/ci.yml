@@ -29,8 +29,6 @@ jobs:
           cache: pip
       - name: Install Zensical
         run: pip install -r requirements.txt
-      - name: Prepare sources
-        run: python scripts/prepare.py
       - name: Build with Zensical
         # --strict fails the build on warnings, such as broken internal links
         run: zensical build --clean --strict

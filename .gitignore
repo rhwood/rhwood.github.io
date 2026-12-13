@@ -5,7 +5,6 @@
 Output
 
 # Zensical Artifacts
-build
 _site
 .cache
 .venv
