@@ -58,6 +58,8 @@ jobs:
     runs-on: ubuntu-latest
     needs: build
     permissions:
+      # Pages backend needs to read the repository to complete the deployment
+      contents: read
       # Needed by actions/deploy-pages to deploy and verify the deployment origin
       pages: write
       id-token: write
