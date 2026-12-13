@@ -1,0 +1,13 @@
+<div class="md-copyright">
+  <div class="md-copyright__highlight">
+    &copy; <span class="copyright-year"></span>
+    <a href="https://creativecommons.org/licenses/by-nd/4.0/">{{ config.site_author }}</a>.
+    Made with <span style="color: red" title="love">&#x2764;&#xFE0E;</span>
+    and <span title="coffee">&#x2615;</span> in Herndon, Virginia.
+    <script>
+      document.querySelectorAll(".copyright-year").forEach(function (el) {
+        el.textContent = new Date().getFullYear()
+      })
+    </script>
+  </div>
+</div>
