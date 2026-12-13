@@ -17,7 +17,7 @@ __Update:__ Use [Jenkins Slave for OS X](https://github.com/rhwood/jenkins-slave
 
 <!-- more -->
 
-I have been using [Jenkins](https://jenkins-ci.org">Jenkins</a> for [continuous integration](https://en.wikipedia.org/wiki/Continuous_integration) (CI) with some Java-based projects, and recently setup Jenkins for CI for a OS X application. For the Java-based projects, running Jenkins on a [Linode](https://www.linode.com/?r=b70e8c306162d25af8a47771c9226cdedf99e94a) works well, but the Linode-based Jenkins instance cannot build iOS or OS X applications.
+I have been using [Jenkins](https://jenkins-ci.org) for [continuous integration](https://en.wikipedia.org/wiki/Continuous_integration) (CI) with some Java-based projects, and recently setup Jenkins for CI for a OS X application. For the Java-based projects, running Jenkins on a [Linode](https://www.linode.com/?r=b70e8c306162d25af8a47771c9226cdedf99e94a) works well, but the Linode-based Jenkins instance cannot build iOS or OS X applications.
 
 Its easy to setup Jenkins to support [distributed builds](https://wiki.jenkins-ci.org/display/JENKINS/Distributed+builds) with a OS X system as a slave, provided the master can initiate SSH communications to the slave. If, like me, your Jenkins master cannot initiate a connection with your slave (which is my desktop iMac), it is still trivial to configure the slave to use [Java Web Start](https://wiki.jenkins-ci.org/display/JENKINS/Distributed+builds#Distributedbuilds-Launchagentheadlesslyfromagentbacktomasteroncommandline) (JNLP).
 
