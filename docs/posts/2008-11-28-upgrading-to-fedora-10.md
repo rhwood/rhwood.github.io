@@ -28,5 +28,5 @@ Yesterday morning I upgraded my work laptop from Fedora 9 to [Fedora 10](https:/
 
 #### References
 
-* [Fedora 10 Upgrade Experience | tofu.org](https://tofu.org/drupal/node/69)
+* [Fedora 10 Upgrade Experience | tofu.org](https://web.archive.org/web/20090311045500/http://tofu.org/drupal/node/69)
 * [Geekdom » Post Topic » Fedora 10 + VMware Workstation 6.5.0](https://web.archive.org/web/20221207154915/https://geekdom.wesmo.com/2008/11/14/fedora-10-vmware-workstation-650/)
